@@ -46,5 +46,6 @@ Andelans are already used to slack as the major tool of communication. Instead o
 |3. | Add comments to a question | As an Andelan, when I get notified of a question on slack,  I can comment on the question directly on slack. |* User can request a list of comments to the said question to prevent duplication. |- |
 |4. | Tag other slack users or channels to questions, answers and comments directly from slack |As an Andelan, when I post a question, answer or comment on slack, then I can tag another slack user or a channel to get it posted to that channel or get the user notified. * Users can tag another slack user or a channel to get it posted to that channel or get the user notified.| * User tag other users and/or channel using slack username and/or channel name. |- |
 |5. |Search for already asked questions. | As an Andelan, I can search for related questions on Zhishi using a specific keyword followed by a string to search with. |* User can search zhishi’s database directly from search| - |
+|6. | Vote on questions, answers and comment. | As an Andelan, when I see a zhishi question, answer or comment on slack, then I can vote on it while still on slack. |<ul><li>User can upvote or downvote and see how their vote affect the total points allocated.</li><li>User gets notified on Slack when their question, answer or comment is upvoted</li></ul> |- |
 
 
